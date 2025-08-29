@@ -1,0 +1,5 @@
+dist/
+node_modules/
+static/*.js
+static/mf*.json
+static/*mf-types*
